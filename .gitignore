@@ -71,3 +71,6 @@ keystore.properties
 *.tmp
 tmp/
 temp/
+
+# Agents
+.kilo
